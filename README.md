@@ -17,7 +17,7 @@
 
 **VOOL's browser checks every address against block lists that live on your computer.** Your browsing is never sent to a server to be checked. This repository is where those lists are kept, reviewed and signed, and where browser plugins for VOOL are listed.
 
-> **Status:** this is for the browser arriving with VOOL 0.8. The first signed release of the lists is not published yet; until it is, VOOL takes no list from here and blocks nothing with it.
+> **Status:** the browser is in VOOL 0.8 and later (current release: [0.8.1-beta](https://github.com/Parad0x-Labs/vool/releases/latest)). The first signed release of the lists is not published yet; until it is, VOOL takes no list from here and blocks nothing with it.
 
 ## What is here
 
